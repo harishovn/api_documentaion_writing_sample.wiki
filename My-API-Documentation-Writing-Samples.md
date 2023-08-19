@@ -41,5 +41,5 @@ Response Code:<br>
                 "card": 0<br>
             }<br>
         }<br>
-    ]<br>
+    ]\
 }`
