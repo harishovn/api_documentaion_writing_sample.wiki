@@ -19,27 +19,27 @@ GET operation is possible only for this request!<br>
 End point for this operation:<br> 
 `{{baseUrl}}/v1/balance`
 
-Response Code:<br>
-**200 OK**<br>
-`{<br>
-    "object": "balance",<br>
-    "available": [<br>
-        {<br>
-            "amount": 0,<br>
-            "currency": "inr",<br>
-            "source_types": {<br>
-                "card": 0<br>
-            }<br>
-        }<br>
-    ],<br>
-    "livemode": false,<br>
-    "pending": [<br>
-        {<br>
-            "amount": 0,<br>
-            "currency": "inr",<br>
-            "source_types": {<br>
-                "card": 0<br>
-            }<br>
-        }<br>
-    ]\
+Response Code:
+**200 OK**
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "inr",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "inr",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
 }`
